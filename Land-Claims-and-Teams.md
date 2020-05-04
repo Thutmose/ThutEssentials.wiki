@@ -119,3 +119,25 @@ Choices for [perm]:
 -  `/reload_teams` - reload the teams and land from save files, this requires OP
 -  `/show_land` - toggles particle effects outlining claimed land
 -  `/team_teams` - prints a list of all team names
+
+# Misc
+
+## Specific Block Perms toggles
+
+If you rename items with anvils, depending on the naming, you can toggle specific permissions for that block. These names are not case sensitive
+
+-  `public toggle` - sets that block to the same permissions as `/edit_perms public`
+-  `protect toggle` - specifically marks an NPC as invulnerable
+-  `break toggle` - sets that block to the same permissions as `/edit_perms any_break`
+-  'place toggle` - sets that block to the same permissions as `/edit_perms any_place`
+
+## Wilderness Restrictions
+
+There are a set of permissions which can be enabled to prevent interatction/breaking/placing in un-claimed land. These perms are as follows:
+
+-  thutessentials.land.break.unowned
+-  thutessentials.land.place.unowned
+-  thutessentials.land.useitem.unowned
+-  thutessentials.land.useblock.unowned
+-  thutessentials.land.enter.unowned
+
