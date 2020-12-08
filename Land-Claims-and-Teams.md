@@ -129,7 +129,7 @@ If you rename items with anvils, depending on the naming, you can toggle specifi
 -  `public toggle` - sets that block to the same permissions as `/edit_perms public`
 -  `protect toggle` - specifically marks an NPC as invulnerable
 -  `break toggle` - sets that block to the same permissions as `/edit_perms any_break`
--  'place toggle` - sets that block to the same permissions as `/edit_perms any_place`
+-  `place toggle` - sets that block to the same permissions as `/edit_perms any_place`
 
 ## Wilderness Restrictions
 
